@@ -1,0 +1,19 @@
+{
+  "name": "@hiro/axios",
+  "version": "1.0.0",
+  "description": "HIROBOT Axios-compatible HTTP client",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "**/*",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "SEE LICENSE IN LICENSE"
+}
